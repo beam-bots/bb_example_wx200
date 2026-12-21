@@ -19,4 +19,4 @@ permissions:
 
 jobs:
   CI:
-    uses: beam-bots/.github/.github/workflows/elixir-ci.yml@981da88c9791052ac8a72277616d9d5e95ca99f8 # main
+    uses: beam-bots/.github/.github/workflows/elixir-ci.yml@3233d9a2227fbe5432ed6e7eef74f08fd8393343 # main
